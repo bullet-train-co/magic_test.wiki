@@ -6,4 +6,4 @@ Welcome to the magic_test wiki!
 
 ## Common Errors
 
- - [`NameError: undefined local variable or method 'magic_test'`]()
+ - [`NameError: undefined local variable or method 'magic_test'`](NameError:-undefined-local-variable-or-method-'magic_test')
